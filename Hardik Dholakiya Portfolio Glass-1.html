@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hardik Dholakiya Portfolio Glass</title>
+<meta name="claude:search" content="Personal portfolio website for Hardik Dholakiya, a senior backend and full stack developer and tech lead. Visitors read his profile, services, skills, third-party API integrations, work experience with project details, working process and education, filter integrations by category, and copy his contact details. Light, airy single-page developer portfolio in a glassmorphism style with frosted-glass cards over a soft pastel gradient, indigo and coral accents, a floating pill navigation and an API-response profile card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: light single-theme page; soft pastel mesh gradient behind frosted-glass cards on a 1100px column; indigo accent with coral and teal highlights. */
+:root{color-scheme:light;--bg:#f6f7fc;--band:transparent;--card:rgba(255,255,255,.62);--ink:#191a2e;--mute:#555a7b;--line:rgba(25,26,46,.11);--acc:#4f46e5;--acc2:#f0603f;--acc3:#0ea5a0;--accsoft:rgba(79,70,229,.09);--navy:#15162b;--onnavy:#eef0ff;
+--disp:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.wrap>*,.about>*,.job>*,.hero .wrap>*{min-width:0}body{overflow-wrap:break-word}
+h1,h2,h3,h4{font-family:var(--disp);margin:0;text-wrap:balance;line-height:1.15}
+p{margin:0 0 14px}a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+section{padding:76px 0;scroll-margin-top:64px}.band{background:var(--band)}
+.eyebrow{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margin-bottom:12px}
+.intro{color:var(--mute);max-width:64ch;margin:0 0 36px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 13px var(--mono);padding:5px 11px;border-radius:6px;background:var(--band);border:1px solid var(--line);color:var(--ink)}
+.band .chip{background:var(--card)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font:800 18px var(--disp);color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--acc)}
+.links{display:flex;align-items:center;gap:2px}
+.links a{font:600 15px var(--body);color:var(--mute);text-decoration:none;padding:7px 11px;border-radius:6px}
+.links a:hover,.links a.on{color:var(--ink);background:var(--band)}
+.links a.cta{color:var(--bg);background:var(--acc);margin-left:8px;padding:8px 16px}
+@media (max-width:860px){.links a.opt{display:none}}
+@media (max-width:560px){.links a:not(.cta){display:none}}
+</style>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top">Hardik Dholakiya<span>.</span></a>
+<nav class="links" aria-label="Sections">
+<a class="keep" href="#experience">Experience</a><a href="#skills">Skills</a><a class="opt" href="#services">Expertise</a><a class="keep" href="#about">About</a><a class="opt" href="#education">Education</a><a class="cta" href="#contact">Contact</a>
+</nav></div></header>
+
+<style>
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);font-size:19.5px;max-width:58ch;margin:20px 0 28px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn{font:700 16px var(--body);padding:12px 22px;border-radius:8px;text-decoration:none;border:1.5px solid var(--acc);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px -12px var(--acc)}
+.btn.fill{background:var(--acc);color:var(--bg)}.btn.line{color:var(--acc);background:transparent}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mute);font-size:15.5px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:8px}.facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.resp{background:var(--navy);color:#cfdbe6;border-radius:12px;font:13.5px/1.75 var(--mono);box-shadow:0 24px 60px -32px rgba(12,28,44,.6);border:1px solid #1d2f41;overflow:hidden;min-width:0}
+.bar{display:flex;justify-content:space-between;gap:10px;padding:11px 16px;border-bottom:1px solid #1d2f41;font-size:12.5px}
+.get{color:#5fd0c5;font-weight:600}.ok{color:#8fe3a8}
+.resp pre{margin:0;padding:18px 16px;overflow-x:auto;font:inherit}
+.k{color:#5fd0c5}.s{color:#f3c98b}.n{color:#a9c4f5}
+@media (max-width:880px){.hero .wrap{grid-template-columns:1fr;gap:36px}}
+</style>
+<section class="hero" id="top"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i><b></b></div><div class="wrap">
+<div>
+<div class="badge"><span class="dot"></span>Open to Backend, Full Stack and Tech Lead roles</div>
+<p class="eyebrow">Senior Backend Developer · Full Stack Developer · Tech Lead</p>
+<h1>I build <em>reliable, scalable</em> backends for web products.</h1>
+<p class="lead">I'm Hardik Dholakiya, a backend and full stack engineer with 9+ years of experience in Node.js, TypeScript, GraphQL, REST APIs and PostgreSQL. I lead development teams and take products from requirements to production.</p>
+<div class="cta-row"><a class="btn fill" href="#contact">Contact me</a><a class="btn line" href="#experience">View experience</a></div>
+<ul class="facts"><li>Ahmedabad, Gujarat, India</li><li>Tech Lead at Webwise Innovations</li><li>English, Hindi, Gujarati</li></ul>
+</div>
+<div class="resp" aria-label="Profile shown as an API response">
+<div class="bar"><span><span class="get">GET</span> /api/profile</span><span class="ok">200 OK</span></div>
+<pre>{
+  <span class="k">"name"</span>: <span class="s">"Hardik Dholakiya"</span>,
+  <span class="k">"title"</span>: <span class="s">"Senior Backend Developer"</span>,
+  <span class="k">"alsoWorksAs"</span>: [<span class="s">"Full Stack Developer"</span>,
+                  <span class="s">"Tech Lead"</span>],
+  <span class="k">"experienceYears"</span>: <span class="s">"9+"</span>,
+  <span class="k">"coreStack"</span>: [<span class="s">"Node.js"</span>, <span class="s">"TypeScript"</span>,
+                <span class="s">"GraphQL"</span>, <span class="s">"PostgreSQL"</span>],
+  <span class="k">"apiIntegrations"</span>: <span class="n">18</span>,
+  <span class="k">"productionProjects"</span>: <span class="n">5</span>
+}</pre>
+</div>
+</div></section>
+
+<div class="marq" aria-label="Core technologies"><div class="track" id="track">
+<span>Node.js</span><span>TypeScript</span><span>Express.js</span><span>GraphQL</span><span>Apollo</span><span>REST APIs</span><span>PostgreSQL</span><span>Prisma</span><span>Sequelize</span><span>MongoDB</span><span>React.js</span><span>Vue.js</span><span>AWS</span><span>Nginx</span>
+</div></div>
+
+<style>
+.stats{background:var(--navy);color:var(--onnavy);padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 24px;border-left:1px solid #1d2f41}.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:800 40px/1 var(--disp);color:#fff;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;color:#a9b9c9;font-size:15px;line-height:1.4}
+@media (max-width:760px){.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat{border-left:0;padding:22px 12px 22px 0}}
+</style>
+<div class="stats"><div class="wrap">
+<div class="stat"><b>9+</b><span>years of backend and full stack development</span></div>
+<div class="stat"><b>18</b><span>third-party APIs integrated</span></div>
+<div class="stat"><b>5</b><span>production projects delivered</span></div>
+<div class="stat"><b>2020</b><span>leading teams as Tech Lead since</span></div>
+</div></div>
+
+<style>
+.job{display:grid;grid-template-columns:230px 1fr;gap:40px;padding:36px 0;border-top:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.jside{position:sticky;top:84px;align-self:start}
+.jside time{font:600 13.5px var(--mono);color:var(--acc)}
+.jside h3{font-size:22px;font-weight:800;margin:8px 0 6px}
+.jside p{color:var(--mute);font-size:16px;margin:0}
+.proj{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:26px 28px;margin-bottom:16px;transition:border-color .2s,box-shadow .2s}
+.proj:last-child{margin-bottom:0}
+.proj:hover{border-color:color-mix(in srgb,var(--acc) 50%,var(--line));box-shadow:0 14px 34px -26px rgba(12,28,44,.5)}
+.proj header{display:flex;justify-content:space-between;align-items:baseline;gap:10px 16px;flex-wrap:wrap;margin-bottom:8px}
+.proj h4{font-size:21px;font-weight:700}
+.role{font:600 13px var(--mono);color:var(--acc);background:var(--accsoft);padding:4px 10px;border-radius:6px}
+.sum{color:var(--ink);font-weight:500;margin:0 0 6px}
+.proj ul{margin:0 0 16px;padding-left:20px;color:var(--mute)}.proj li{margin:7px 0;max-width:78ch}.proj li::marker{color:var(--acc)}
+.proj li b{color:var(--ink);font-weight:600}
+@media (max-width:880px){.job{grid-template-columns:1fr;gap:18px}.jside{position:static}}
+</style>
+<section id="experience"><div class="wrap">
+<p class="eyebrow">Experience</p>
+<h2>Work experience and projects</h2>
+<p class="intro">Two companies and five production projects, listed with my role and the work I was responsible for on each.</p>
+
+<div class="job">
+<div class="jside"><time>Dec 2020 – Present</time><h3>Webwise Innovations Pvt. Ltd.</h3><p>Tech Lead / Team Lead, Backend Development<br>Ahmedabad</p></div>
+<div>
+<article class="proj">
+<header><h4>BixJet</h4><span class="role">Team Lead &amp; Backend Developer</span></header>
+<p class="sum">The company's in-house product, where I lead backend development and third-party integrations.</p>
+<ul>
+<li>Built and maintained backend services using <b>Node.js, Sequelize and PostgreSQL</b> with a React.js frontend.</li>
+<li>Designed a <b>GraphQL (Apollo) API gateway</b> unifying multiple services, reducing API response time and improving system efficiency.</li>
+<li>Integrated <b>18 third-party APIs</b>: payments (Stripe, PayPal, Razorpay), messaging and email (Twilio, SendGrid, Zapmail, Unipile, WhatsApp, Gmail, Outlook), calendars (Google, Zoho, iCloud), Zoom and social platforms (Facebook, Instagram, X/Twitter, Google My Business), with reliable data syncing.</li>
+<li>Managed server operations, including version control, code deployment, Nginx, domain setup and SSL, and planned sprints and releases in Jira.</li>
+</ul>
+<div class="chips"><span class="chip">Node.js</span><span class="chip">GraphQL</span><span class="chip">Apollo</span><span class="chip">Sequelize</span><span class="chip">PostgreSQL</span><span class="chip">React.js</span></div>
+</article>
+<article class="proj">
+<header><h4>mVedas</h4><span class="role">Team Lead &amp; Backend Developer</span></header>
+<p class="sum">A cross-platform web application with a React.js frontend and a Node.js backend.</p>
+<ul>
+<li>Developed and maintained the <b>Node.js/Express.js backend</b> using <b>Prisma ORM and PostgreSQL</b>.</li>
+<li>Designed and optimized <b>RESTful APIs</b> providing secure, reliable communication with the React.js frontend.</li>
+<li>Owned server-side quality: debugging, performance tuning and production deployments.</li>
+<li>Led sprint planning and release cycles in Jira, prioritizing work against project needs and deadlines.</li>
+<li>Worked with clients to gather requirements and translated them into clear technical direction for the development team.</li>
+</ul>
+<div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">React.js</span></div>
+</article>
+<article class="proj">
+<header><h4>Dream College Planner</h4><span class="role">Team Lead &amp; Backend Developer</span></header>
+<p class="sum">A college admissions planning platform for students.</p>
+<ul>
+<li><b>Led the development team</b> and owned backend development, building <b>REST APIs</b> with Node.js, TypeScript, Prisma and PostgreSQL.</li>
+<li>Delivered profile building (academics, AP/SAT/ACT scores, extracurriculars, projects), college search with wishlists and <b>AI-powered college suggestions</b>.</li>
+<li>Implemented a calendar with test reminders and an analytics dashboard.</li>
+<li>Enabled SAT/ACT/AP coaching and tutoring, mentor booking, counselor chat and parent access.</li>
+</ul>
+<div class="chips"><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">REST APIs</span><span class="chip">React</span></div>
+</article>
+</div>
+</div>
+
+<div class="job">
+<div class="jside"><time>Jan 2017 – Dec 2020</time><h3>Arsenaltech Pvt. Ltd.</h3><p>Software Engineer (Intern to Full-time)<br>Ahmedabad</p></div>
+<div>
+<article class="proj">
+<header><h4>ProCC</h4><span class="role">Dedicated Developer</span></header>
+<p class="sum">An eCommerce website built on Node.js, Magento and Vue Storefront.</p>
+<ul>
+<li>Developed and maintained <b>RESTful APIs with Node.js</b> for secure, efficient communication between services.</li>
+<li>Worked directly with the client to discuss requirements, assess technical feasibility and propose technical solutions.</li>
+<li>Coordinated with QA, technical support and management to align on requirements and resolve issues.</li>
+<li>Performed regular code deployments and server maintenance to keep the application stable and up to date.</li>
+<li>Built and enhanced the storefront UI with Vue.js, Vuex and Vue Storefront.</li>
+</ul>
+<div class="chips"><span class="chip">Node.js</span><span class="chip">Mongoose</span><span class="chip">Magento</span><span class="chip">Vue.js</span><span class="chip">Vuex</span><span class="chip">Vue Storefront</span></div>
+</article>
+<article class="proj">
+<header><h4>Erincondren</h4><span class="role">Full-Stack Developer</span></header>
+<p class="sum">An eCommerce website built with Laravel, MySQL and Vue.js.</p>
+<ul>
+<li>Developed new features and resolved bugs in a <b>Laravel and MySQL</b> application, improving quality and user experience.</li>
+<li>Optimized and maintained existing functionality to improve performance and reliability.</li>
+<li>Worked closely with the testing team, support and management to refine requirements and prioritize fixes.</li>
+<li>Contributed across all SDLC phases: analysis, design, coding, implementation and testing.</li>
+<li>Built interactive UI components with Vue.js and managed application state with Vuex.</li>
+</ul>
+<div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Vue.js</span><span class="chip">Vuex</span></div>
+</article>
+</div>
+</div>
+</div></section>
+
+<style>
+.skt{border-top:1px solid var(--line)}
+.skr{display:grid;grid-template-columns:210px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.skr h3{font-size:18px;font-weight:700;padding-top:3px}.skr h3 small{display:block;font:400 14.5px var(--body);color:var(--mute);margin-top:4px}
+.skr.core .chip{background:var(--accsoft);border-color:color-mix(in srgb,var(--acc) 35%,var(--line))}
+@media (max-width:700px){.skr{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<p class="eyebrow">Technical skills</p>
+<h2>Tools and technologies</h2>
+<p class="intro">The stack I use day to day, grouped by where it sits in a project.</p>
+<div class="skt">
+<div class="skr core"><h3>Backend<small>Primary focus</small></h3><div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">RESTful API Design</span><span class="chip">GraphQL</span><span class="chip">Apollo</span><span class="chip">Prisma</span><span class="chip">Sequelize</span><span class="chip">Mongoose</span><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">CodeIgniter</span></div></div>
+<div class="skr"><h3>Databases</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Database Design</span><span class="chip">Query Optimization</span></div></div>
+<div class="skr"><h3>Frontend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Vue.js</span><span class="chip">Vuex</span><span class="chip">Vue Storefront</span><span class="chip">HTML5</span><span class="chip">CSS3 / SCSS</span><span class="chip">Bootstrap</span></div></div>
+<div class="skr"><h3>Cloud &amp; DevOps</h3><div class="chips"><span class="chip">AWS</span><span class="chip">DigitalOcean</span><span class="chip">Google Cloud Console</span><span class="chip">Nginx</span><span class="chip">SSL Configuration</span><span class="chip">Code Deployment</span><span class="chip">Server Maintenance</span></div></div>
+<div class="skr"><h3>Tools &amp; practices</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Bitbucket</span><span class="chip">TFS</span><span class="chip">Jira</span><span class="chip">Agile / Scrum</span><span class="chip">Sprint Planning</span><span class="chip">SDLC</span><span class="chip">Magento</span></div></div>
+</div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:600 15px var(--body);padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.ints{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px}
+.int{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;transition:opacity .2s}
+.int b{display:block;font:700 16px var(--body);line-height:1.3}.int small{font:500 12px var(--mono);color:var(--mute)}
+.int.off{opacity:.2}
+.count{font:500 14px var(--mono);color:var(--mute);margin:16px 0 0}
+</style>
+<section id="integrations"><div class="wrap">
+<p class="eyebrow">Third-party API integrations</p>
+<h2>18 services integrated</h2>
+<p class="intro">Each of these was connected to a production application, with data kept in sync between the service and the product.</p>
+<div class="filters" role="group" aria-label="Filter integrations by category">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="pay" aria-pressed="false">Payments</button>
+<button type="button" data-f="msg" aria-pressed="false">Messaging &amp; Email</button>
+<button type="button" data-f="cal" aria-pressed="false">Calendars &amp; Meetings</button>
+<button type="button" data-f="soc" aria-pressed="false">Social</button>
+</div>
+<div class="ints">
+<div class="int" data-c="pay"><b>Stripe</b><small>Payments</small></div><div class="int" data-c="pay"><b>PayPal</b><small>Payments</small></div><div class="int" data-c="pay"><b>Razorpay</b><small>Payments</small></div>
+<div class="int" data-c="msg"><b>Twilio</b><small>Messaging</small></div><div class="int" data-c="msg"><b>SendGrid</b><small>Email</small></div><div class="int" data-c="msg"><b>Zapmail</b><small>Email</small></div><div class="int" data-c="msg"><b>Unipile</b><small>Messaging</small></div><div class="int" data-c="msg"><b>WhatsApp</b><small>Messaging</small></div><div class="int" data-c="msg"><b>Gmail</b><small>Email</small></div><div class="int" data-c="msg"><b>Outlook</b><small>Email</small></div>
+<div class="int" data-c="cal"><b>Google Calendar</b><small>Calendar</small></div><div class="int" data-c="cal"><b>Zoho Calendar</b><small>Calendar</small></div><div class="int" data-c="cal"><b>iCloud Calendar</b><small>Calendar</small></div><div class="int" data-c="cal"><b>Zoom</b><small>Meetings</small></div>
+<div class="int" data-c="soc"><b>Facebook</b><small>Social</small></div><div class="int" data-c="soc"><b>Instagram</b><small>Social</small></div><div class="int" data-c="soc"><b>X (Twitter)</b><small>Social</small></div><div class="int" data-c="soc"><b>Google My Business</b><small>Social</small></div>
+</div>
+<p class="count" id="intcount" aria-live="polite">Showing all 18 integrations</p>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sv{background:var(--card);padding:28px 26px;transition:background .2s}
+.sv:hover{background:color-mix(in srgb,var(--accsoft) 55%,var(--card))}
+.sv svg{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px}
+.sv h3{font-size:19px;font-weight:700;margin-bottom:8px}.sv p{margin:0;color:var(--mute);font-size:16px}
+@media (max-width:880px){.svc{grid-template-columns:repeat(2,1fr)}}@media (max-width:560px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+<p class="eyebrow">What I do</p>
+<h2>Areas of expertise</h2>
+<p class="intro">Six areas where I have delivered production work, from API design through to deployment and team leadership.</p>
+<div class="svc">
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg><h3>API development</h3><p>RESTful and GraphQL APIs built with Node.js, Express.js and TypeScript. I designed a GraphQL (Apollo) API gateway that unified multiple services and reduced API response time.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><h3>Database design</h3><p>Schema design and query optimization on PostgreSQL, MySQL and MongoDB, using Prisma, Sequelize and Mongoose as the data layer.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8"/></svg><h3>Third-party integrations</h3><p>18 services connected with reliable data syncing: payments, messaging and email, calendars, video meetings and social platforms.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Full stack web applications</h3><p>Complete web applications with React.js or Vue.js frontends on Node.js or Laravel backends, covering every SDLC phase from analysis to testing.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg><h3>Deployment and server operations</h3><p>Code deployment, Nginx configuration, domain setup and SSL on AWS, DigitalOcean and Google Cloud, plus debugging and performance tuning in production.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14.5c1.8.9 3 2.7 3 5.5"/></svg><h3>Technical leadership</h3><p>Leading development teams since 2020: gathering requirements from clients, setting technical direction, and planning sprints and releases in Jira.</p></div>
+</div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:start}
+.about p{color:var(--mute);max-width:66ch}.about p b{color:var(--ink);font-weight:600}
+.glance{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:6px 22px}
+.glance dl{margin:0}.glance div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.glance div:last-child{border-bottom:0}
+.glance dt{font:600 12.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--acc);padding-top:3px}
+.glance dd{margin:0;font-size:16px;font-weight:500}
+@media (max-width:880px){.about{grid-template-columns:1fr;gap:28px}}
+</style>
+<section id="about"><div class="wrap">
+<p class="eyebrow">About</p>
+<h2>A backend engineer who also leads the team</h2>
+<div class="about">
+<div>
+<p>I am a <b>Senior Backend Developer and Tech Lead with 9+ years of experience</b> building web applications for eCommerce, EdTech and business software. Most of my work is on the server side: designing APIs, modelling databases and keeping systems dependable in production.</p>
+<p>Since 2020 I have led development at <b>Webwise Innovations</b>, where I am responsible for backend architecture, sprint planning, releases and client communication on products such as BixJet, mVedas and Dream College Planner. Before that I spent four years at <b>Arsenaltech</b>, growing from intern to full-time software engineer on eCommerce platforms and earning the company's Best Performance Award.</p>
+<p>I also work across the stack. I have built frontends with <b>React.js and Vue.js</b>, connected products to 18 third-party services covering payments, messaging, calendars and social media, and I handle deployment myself, including servers, Nginx, domains and SSL.</p>
+<p>What I enjoy most is turning a client's requirements into a clear technical plan, and then guiding a team to deliver it on schedule.</p>
+</div>
+<aside class="glance" aria-label="At a glance"><dl>
+<div><dt>Role</dt><dd>Tech Lead / Team Lead, Backend Development</dd></div>
+<div><dt>Company</dt><dd>Webwise Innovations Pvt. Ltd.</dd></div>
+<div><dt>Experience</dt><dd>9+ years, since January 2017</dd></div>
+<div><dt>Focus</dt><dd>API development, database design, integrations</dd></div>
+<div><dt>Education</dt><dd>Master of Computer Applications (MCA)</dd></div>
+<div><dt>Location</dt><dd>Ahmedabad, Gujarat, India</dd></div>
+</dl></aside>
+</div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--acc);padding-top:18px;counter-increment:s}
+.step::before{content:"0" counter(s);font:600 14px var(--mono);color:var(--acc)}
+.step h3{font-size:19px;font-weight:700;margin:8px 0 8px}.step p{margin:0;color:var(--mute);font-size:16px}
+@media (max-width:880px){.steps{grid-template-columns:repeat(2,1fr)}}@media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="process"><div class="wrap">
+<p class="eyebrow">How I work</p>
+<h2>From requirements to release</h2>
+<p class="intro">The same four stages run through every project I lead.</p>
+<div class="steps">
+<div class="step"><h3>Understand</h3><p>I talk to the client directly, gather requirements, assess technical feasibility and agree on what will be built.</p></div>
+<div class="step"><h3>Design</h3><p>I define the API architecture and database design, then break the work into prioritized sprints in Jira.</p></div>
+<div class="step"><h3>Build</h3><p>I develop the backend with the team, coordinate with QA and support, and keep performance and security in view.</p></div>
+<div class="step"><h3>Deploy and maintain</h3><p>I handle deployment, Nginx, domains and SSL, then keep the application stable with debugging and tuning.</p></div>
+</div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ed{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:22px 24px}
+.ed time{font:600 13px var(--mono);color:var(--acc)}.ed h3{font-size:19px;font-weight:700;margin:8px 0 6px}.ed p{margin:0;color:var(--mute);font-size:16px}
+@media (max-width:880px){.edu{grid-template-columns:1fr}}
+</style>
+<section id="education"><div class="wrap">
+<p class="eyebrow">Education and recognition</p>
+<h2>Academic background</h2>
+<div class="edu" style="margin-top:28px">
+<div class="ed"><time>May 2015 – Apr 2017</time><h3>Master of Computer Applications (MCA)</h3><p>L. J. Institute of Engineering and Technology, Gujarat Technological University. CGPA 8.04.</p></div>
+<div class="ed"><time>Jun 2012 – Mar 2015</time><h3>Bachelor of Computer Applications (BCA)</h3><p>L. J. College of Computer Applications, Gujarat University. CGPA 6.44.</p></div>
+<div class="ed"><time>Recognition</time><h3>Best Performance Award</h3><p>Awarded by Arsenaltech Pvt. Ltd. during my time there as a software engineer.</p></div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--navy);color:var(--onnavy)}
+.contact .eyebrow{color:#5fd0c5}.contact h2{color:#fff}
+.contact .intro{color:#a9b9c9}
+.rows{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(255,255,255,.04);border:1px solid #1d2f41;border-radius:10px;padding:15px 18px;min-width:0}
+.row small{display:block;font:600 12px var(--mono);color:#5fd0c5;text-transform:uppercase;letter-spacing:.1em}
+.row .v{font:500 15.5px var(--mono);overflow-wrap:anywhere;color:#fff}
+.copy{font:600 14px var(--body);padding:7px 14px;border-radius:6px;border:1px solid #5fd0c5;background:transparent;color:#5fd0c5;cursor:pointer;flex:none}
+.copy:hover,.copy.done{background:#5fd0c5;color:#08101a}
+footer{background:var(--navy);border-top:1px solid #1d2f41;padding:22px 0;color:#7f93a6;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:720px){.rows{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+<p class="eyebrow">Contact</p>
+<h2>Let's talk about your next project or role</h2>
+<p class="intro">I am open to Senior Backend Developer, Full Stack Developer and Tech Lead opportunities. Email is the quickest way to reach me.</p>
+<div class="rows">
+<div class="row"><div><small>Email</small><span class="v">dholakiyahardik10@gmail.com</span></div><button class="copy" type="button" data-copy="dholakiyahardik10@gmail.com">Copy</button></div>
+<div class="row"><div><small>Phone</small><span class="v">+91 9099 130174</span></div><button class="copy" type="button" data-copy="+919099130174">Copy</button></div>
+<div class="row"><div><small>LinkedIn</small><a class="v" href="https://www.linkedin.com/in/hardik-dholakiya" target="_blank" rel="noopener">linkedin.com/in/hardik-dholakiya</a></div></div>
+<div class="row"><div><small>GitHub</small><a class="v" href="https://github.com/dholakiya-hardik" target="_blank" rel="noopener">github.com/dholakiya-hardik</a></div></div>
+</div>
+</div></section>
+<footer><div class="wrap"><span>Hardik Dholakiya · Senior Backend Developer and Tech Lead</span><span>Ahmedabad, Gujarat, India</span></div></footer>
+
+<style>
+/* Soft glass skin */
+body{overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(60vw 50vh at 8% 0%,#d6e6ff 0,transparent 70%),
+ radial-gradient(50vw 50vh at 100% 8%,#e9defe 0,transparent 70%),
+ radial-gradient(50vw 45vh at 85% 70%,#ffe3d3 0,transparent 70%),
+ radial-gradient(55vw 50vh at 0% 85%,#d8f7ea 0,transparent 70%),var(--bg)}
+h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.03em}
+.eyebrow{color:var(--acc);font-weight:500}
+.nav{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;top:12px;padding:0 14px}
+.nav .wrap{max-width:920px;height:56px;padding:0 8px 0 24px;border-radius:999px;background:rgba(255,255,255,.66);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff;box-shadow:0 10px 30px -18px rgba(25,26,46,.35)}
+.brand span{color:var(--acc2)}
+.links a{border-radius:999px}.links a:hover,.links a.on{background:rgba(79,70,229,.09);color:var(--acc)}
+.links a.cta{background:var(--ink);color:#fff}
+.hero{position:relative;overflow:hidden;border-bottom:0;margin-top:-68px;padding:150px 0 56px}
+.hero .wrap{position:relative}
+.aurora{position:absolute;inset:0;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:drift 16s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:420px;height:420px;background:#b9c8ff;left:-100px;top:20px}
+.aurora i:nth-child(2){width:380px;height:380px;background:#ffc9b3;right:-60px;top:-60px;animation-delay:-5s}
+.aurora i:nth-child(3){width:300px;height:300px;background:#b5f0dc;left:46%;top:340px;animation-delay:-9s}
+.aurora b{display:none}
+@keyframes drift{to{transform:translate(40px,30px) scale(1.12)}}
+.badge{display:inline-flex;align-items:center;gap:9px;font:600 14px var(--body);padding:7px 14px;border-radius:999px;border:1px solid #fff;background:rgba(255,255,255,.7);color:var(--ink);margin-bottom:22px;box-shadow:0 8px 20px -14px rgba(25,26,46,.4)}
+.dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}70%{box-shadow:0 0 0 8px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+.hero h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.04em;line-height:1.04}
+.hero h1 em,.stat b,.step::before{background:linear-gradient(95deg,var(--acc) 10%,#9b5cf6 50%,var(--acc2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border-radius:999px;border-color:transparent}
+.btn.fill{background:linear-gradient(95deg,var(--acc),#7c5cf6);color:#fff;box-shadow:0 14px 30px -12px rgba(79,70,229,.65)}
+.btn.line{color:var(--ink);background:rgba(255,255,255,.7);border:1px solid #fff}
+.facts li::before{background:var(--acc2)}
+.resp{border-radius:22px;border:1px solid rgba(255,255,255,.15);background:#15162b;box-shadow:0 40px 80px -32px rgba(79,70,229,.6),0 0 0 8px rgba(255,255,255,.45);transform:rotate(-1.5deg)}
+.bar{border-bottom-color:#2a2c4a}.k{color:#a5b4fc}.s{color:#fdba9b}.n{color:#7ee0c9}.get{color:#c4b5fd}
+.marq{overflow:hidden;padding:14px 0;background:rgba(255,255,255,.5);border-block:1px solid #fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:40px;width:max-content;animation:slide 40s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track span{font:600 15.5px var(--body);color:var(--mute);white-space:nowrap;display:flex;align-items:center;gap:40px}
+.track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.stats{background:none;padding:48px 0 0}.stats .wrap{gap:16px}
+.stat,.stat:first-child{padding:26px 24px}
+.stat b{font-size:48px}.stat span{color:var(--mute)}
+.stat,.glance,.proj,.ed,.sv,.int,.step{background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff;border-radius:22px;box-shadow:0 14px 34px -24px rgba(25,26,46,.35);transition:transform .25s,box-shadow .25s}
+.proj:hover,.ed:hover,.sv:hover,.step:hover{transform:translateY(-4px);box-shadow:0 26px 50px -26px rgba(79,70,229,.5);border-color:#fff;background:rgba(255,255,255,.78)}
+.glance div{border-bottom-color:var(--line)}
+.svc{background:none;border:0;gap:16px;overflow:visible;border-radius:0}
+.sv svg{width:50px;height:50px;padding:11px;border-radius:15px;stroke:#fff;background:linear-gradient(135deg,var(--acc),#8b6cf7);box-shadow:0 10px 20px -10px rgba(79,70,229,.7)}
+.sv:nth-child(2) svg,.sv:nth-child(5) svg{background:linear-gradient(135deg,#0ea5a0,#34d399);box-shadow:0 10px 20px -10px rgba(14,165,160,.7)}
+.sv:nth-child(3) svg,.sv:nth-child(4) svg{background:linear-gradient(135deg,var(--acc2),#fb9a6b);box-shadow:0 10px 20px -10px rgba(240,96,63,.7)}
+.chip{border-radius:999px;background:rgba(255,255,255,.75);border-color:var(--line);color:var(--ink)}.band .chip{background:rgba(255,255,255,.75)}
+.skr.core .chip{background:var(--accsoft);color:var(--acc);border-color:rgba(79,70,229,.25);font-weight:500}
+.skt{border-top-color:var(--line)}.skr{border-bottom-color:var(--line)}
+.filters button{border-radius:999px;background:rgba(255,255,255,.7);border-color:#fff;color:var(--mute)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.int{border-radius:16px;padding-left:16px}
+.int b::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:var(--c,var(--acc))}
+.int[data-c="pay"]{--c:#f59e0b}.int[data-c="msg"]{--c:#10b981}.int[data-c="cal"]{--c:var(--acc)}.int[data-c="soc"]{--c:var(--acc2)}
+.int small{padding-left:17px}
+.job{border-top-color:var(--line)}
+.jside time,.ed time{color:var(--acc2)}
+.role{border-radius:999px;color:var(--acc);background:var(--accsoft)}
+.proj li::marker{color:var(--acc)}
+.step{border-top:1px solid #fff;padding:24px}
+.step::before{font:800 38px/1 var(--disp)}
+.step h3{margin-top:10px}
+.contact{background:none;padding:76px 16px}
+.contact .wrap{max-width:1052px;border-radius:32px;padding:clamp(28px,5vw,60px);background:radial-gradient(560px circle at 10% 0%,rgba(124,92,246,.5),transparent 60%),radial-gradient(520px circle at 100% 100%,rgba(240,96,63,.32),transparent 60%),var(--navy);box-shadow:0 40px 80px -40px rgba(21,22,43,.8)}
+.contact .eyebrow{color:#c4b5fd}.contact .intro{color:#c7cbe8}
+.row{border-radius:16px;border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.07)}
+.row small{color:#c4b5fd}
+.copy{border-radius:999px;border-color:#fff;color:#fff}.copy:hover,.copy.done{background:#fff;color:var(--navy)}
+footer{background:none;border-top:1px solid var(--line);color:var(--mute)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease,box-shadow .25s}.js .rv.in{opacity:1;transform:none}
+.js .proj.rv.in:hover,.js .ed.rv.in:hover,.js .sv.rv.in:hover,.js .step.rv.in:hover{transform:translateY(-4px)}
+@media (max-width:880px){.resp{transform:none}}
+@media (max-width:560px){.nav .wrap{padding-left:18px}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+</style>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,IO='IntersectionObserver' in window;
+  var tr=document.getElementById('track');
+  if(tr&&!reduce){[].slice.call(tr.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');tr.appendChild(c)})}
+  var rv=document.querySelectorAll('.stat,.glance,.sv,.skr,.proj,.step,.ed,.contact .wrap');
+  rv.forEach(function(el){el.classList.add('rv')});
+  if(IO&&!reduce){var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.08});rv.forEach(function(el){ro.observe(el)})}
+  else rv.forEach(function(el){el.classList.add('in')});
+  document.querySelectorAll('.stat,.glance,.proj,.ed,.sv').forEach(function(t){t.addEventListener('pointermove',function(e){var r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+
+  var btns=document.querySelectorAll('.filters button'),items=document.querySelectorAll('.int'),out=document.getElementById('intcount');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.dataset.f,n=0;
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    items.forEach(function(i){var on=f==='all'||i.dataset.c===f;i.classList.toggle('off',!on);if(on)n++});
+    out.textContent=f==='all'?'Showing all 18 integrations':'Showing '+n+' of 18 integrations: '+b.textContent;
+  })});
+  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+    var done=function(t){b.textContent=t;b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1600)};
+    try{navigator.clipboard.writeText(b.dataset.copy).then(function(){done('Copied')},function(){done('Select and copy')})}catch(e){done('Select and copy')}
+  })});
+  var links=document.querySelectorAll('.links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',!a.classList.contains('cta')&&a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)so.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
