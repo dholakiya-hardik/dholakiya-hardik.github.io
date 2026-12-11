@@ -60,10 +60,11 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 @media (max-width:860px){.links a.opt{display:none}}
 @media (max-width:560px){.links a:not(.cta){display:none}}
 </style>
+<canvas id="fx" aria-hidden="true"></canvas>
 <header class="nav"><div class="wrap">
 <a class="brand" href="#top">Hardik Dholakiya<span>.</span></a>
 <nav class="links" aria-label="Sections">
-<a class="keep" href="#experience">Experience</a><a href="#skills">Skills</a><a class="opt" href="#services">Expertise</a><a class="keep" href="#about">About</a><a class="opt" href="#education">Education</a><a class="cta" href="#contact">Contact</a>
+<a class="keep" href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Experience</a><a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.500 4l-3 16"/></svg>Skills</a><a class="opt" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.700 5.600 6.100.900-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.900z"/></svg>Expertise</a><a class="keep" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></svg>About</a><a class="opt" href="#education"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.500 2.700 3 6 3s6-1.500 6-3v-5"/></svg>Education</a><a class="keep res" href="assets/Hardik_Dholakiya_Resume.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Resume</a><a class="cta" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</a>
 </nav></div></header>
 
 <style>
@@ -90,23 +91,16 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <div class="badge"><span class="dot"></span>Open to Full Stack and Tech Lead roles</div>
 <p class="eyebrow">Full Stack Developer · Tech Lead</p>
 <h1>Building <em>reliable, scalable</em> web platforms and leading the teams that ship them.</h1>
-<p class="lead">I'm Hardik Dholakiya, a full stack engineer with 9+ years of experience in Node.js, TypeScript, GraphQL, REST APIs and PostgreSQL. I lead development teams and take products from requirements to production.</p>
-<div class="cta-row"><a class="btn fill" href="#contact">Contact me</a><a class="btn line" href="#experience">View experience</a></div>
+<p class="lead">I'm Hardik Dholakiya, a full stack developer based in Ahmedabad. I have spent 9+ years building web applications with Node.js, TypeScript, GraphQL, REST APIs and PostgreSQL, and since 2020 I have led development teams from first requirements through to production.</p>
+<div class="cta-row"><a class="btn fill" href="#contact">Contact me</a><a class="btn line" href="#experience">View experience</a><a class="btn line" href="assets/Hardik_Dholakiya_Resume.pdf" download>Download CV</a></div>
 <ul class="facts"><li>Ahmedabad, Gujarat, India</li><li>Tech Lead at Webwise Innovations</li><li>English, Hindi, Gujarati</li></ul>
 </div>
-<div class="resp" aria-label="Profile shown as an API response">
-<div class="bar"><span><span class="get">GET</span> /api/profile</span><span class="ok">200 OK</span></div>
-<pre>{
-  <span class="k">"name"</span>: <span class="s">"Hardik Dholakiya"</span>,
-  <span class="k">"title"</span>: <span class="s">"Full Stack Developer"</span>,
-  <span class="k">"alsoWorksAs"</span>: [<span class="s">"Tech Lead"</span>],
-  <span class="k">"experienceYears"</span>: <span class="s">"9+"</span>,
-  <span class="k">"coreStack"</span>: [<span class="s">"Node.js"</span>, <span class="s">"TypeScript"</span>,
-                <span class="s">"GraphQL"</span>, <span class="s">"PostgreSQL"</span>],
-  <span class="k">"apiIntegrations"</span>: <span class="n">18</span>,
-  <span class="k">"productionProjects"</span>: <span class="n">5</span>
-}</pre>
+<aside class="pcard" aria-label="Profile">
+<div class="pphoto" id="me"><img src="assets/profile.jpg" alt="Hardik Dholakiya, Full Stack Developer and Tech Lead" width="800" height="960"><span class="ph" aria-hidden="true">HD</span>
+<div class="pwho"><div><strong>Hardik Dholakiya</strong><small>Full Stack Developer</small></div><span class="pexp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.500 7.500 21l4.500-2.500 4.500 2.500L15 13.500"/></svg>9+ Yrs Exp</span></div>
 </div>
+<div class="ptags"><span class="chip">Node.js</span><span class="chip">REST &amp; GraphQL</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">React &amp; Vue.js</span></div>
+</aside>
 </div></section>
 
 <div class="marq" aria-label="Core technologies"><div class="track" id="track">
@@ -125,7 +119,7 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <div class="stat"><b>9+</b><span>years of full stack development</span></div>
 <div class="stat"><b>18</b><span>third-party APIs integrated</span></div>
 <div class="stat"><b>5</b><span>production projects delivered</span></div>
-<div class="stat"><b>2020</b><span>leading teams as Tech Lead since</span></div>
+<div class="stat"><b>2020</b><span>the year I started leading teams</span></div>
 </div></div>
 
 <style>
@@ -149,19 +143,19 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <section id="experience"><div class="wrap">
 <p class="eyebrow">Experience</p>
 <h2>Work experience and projects</h2>
-<p class="intro">Two companies and five production projects, listed with my role and the work I was responsible for on each.</p>
+<p class="intro">I have worked at two companies on five production projects. Here is my role on each one and what I was responsible for.</p>
 
 <div class="job">
 <div class="jside"><time>Dec 2020 – Present</time><h3>Webwise Innovations Pvt. Ltd.</h3><p>Tech Lead / Team Lead, Full Stack Development<br>Ahmedabad</p></div>
 <div>
 <article class="proj">
 <header><h4>BixJet</h4><span class="role">Team Lead &amp; Full Stack Developer</span></header>
-<p class="sum">The company's in-house product, where I lead backend development and third-party integrations.</p>
+<p class="sum">The company's in-house product. I lead its backend development and third-party integrations.</p>
 <ul>
-<li>Built and maintained backend services using <b>Node.js, Sequelize and PostgreSQL</b> with a React.js frontend.</li>
-<li>Designed a <b>GraphQL (Apollo) API gateway</b> unifying multiple services, reducing API response time and improving system efficiency.</li>
-<li>Integrated <b>18 third-party APIs</b>: payments (Stripe, PayPal, Razorpay), messaging and email (Twilio, SendGrid, Zapmail, Unipile, WhatsApp, Gmail, Outlook), calendars (Google, Zoho, iCloud), Zoom and social platforms (Facebook, Instagram, X/Twitter, Google My Business), with reliable data syncing.</li>
-<li>Managed server operations, including version control, code deployment, Nginx, domain setup and SSL, and planned sprints and releases in Jira.</li>
+<li>Build and maintain the backend services in <b>Node.js, Sequelize and PostgreSQL</b>, alongside a React.js frontend.</li>
+<li>Designed a <b>GraphQL (Apollo) API gateway</b> that puts multiple services behind one API. It reduced API response time and made the system more efficient.</li>
+<li>Integrated <b>18 third-party APIs</b>: payments (Stripe, PayPal, Razorpay), messaging and email (Twilio, SendGrid, Zapmail, Unipile, WhatsApp, Gmail, Outlook), calendars (Google, Zoho, iCloud), Zoom and social platforms (Facebook, Instagram, X/Twitter, Google My Business), keeping data reliably in sync with each one.</li>
+<li>Look after server operations as well: version control, code deployment, Nginx, domain setup and SSL. I also plan the sprints and releases in Jira.</li>
 </ul>
 <div class="chips"><span class="chip">Node.js</span><span class="chip">GraphQL</span><span class="chip">Apollo</span><span class="chip">Sequelize</span><span class="chip">PostgreSQL</span><span class="chip">React.js</span></div>
 </article>
@@ -169,11 +163,11 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <header><h4>mVedas</h4><span class="role">Team Lead &amp; Full Stack Developer</span></header>
 <p class="sum">A cross-platform web application with a React.js frontend and a Node.js backend.</p>
 <ul>
-<li>Developed and maintained the <b>Node.js/Express.js backend</b> using <b>Prisma ORM and PostgreSQL</b>.</li>
-<li>Designed and optimized <b>RESTful APIs</b> providing secure, reliable communication with the React.js frontend.</li>
-<li>Owned server-side quality: debugging, performance tuning and production deployments.</li>
-<li>Led sprint planning and release cycles in Jira, prioritizing work against project needs and deadlines.</li>
-<li>Worked with clients to gather requirements and translated them into clear technical direction for the development team.</li>
+<li>Develop and maintain the <b>Node.js/Express.js backend</b> with <b>Prisma ORM and PostgreSQL</b>.</li>
+<li>Designed and optimized the <b>RESTful APIs</b> that the React.js frontend relies on, with security and reliability in mind.</li>
+<li>Responsible for server-side quality: debugging, performance tuning and production deployments.</li>
+<li>Run sprint planning and release cycles in Jira, and prioritize the work around project needs and deadlines.</li>
+<li>Talk with clients to understand their requirements, then turn those into clear technical direction for the development team.</li>
 </ul>
 <div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">React.js</span></div>
 </article>
@@ -181,10 +175,10 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <header><h4>Dream College Planner</h4><span class="role">Team Lead &amp; Full Stack Developer</span></header>
 <p class="sum">A college admissions planning platform for students.</p>
 <ul>
-<li><b>Led the development team</b> and owned backend development, building <b>REST APIs</b> with Node.js, TypeScript, Prisma and PostgreSQL.</li>
+<li><b>Led the development team</b> and owned the backend, building its <b>REST APIs</b> with Node.js, TypeScript, Prisma and PostgreSQL.</li>
 <li>Delivered profile building (academics, AP/SAT/ACT scores, extracurriculars, projects), college search with wishlists and <b>AI-powered college suggestions</b>.</li>
-<li>Implemented a calendar with test reminders and an analytics dashboard.</li>
-<li>Enabled SAT/ACT/AP coaching and tutoring, mentor booking, counselor chat and parent access.</li>
+<li>Built a calendar with test reminders and an analytics dashboard.</li>
+<li>Added SAT/ACT/AP coaching and tutoring, mentor booking, counselor chat and parent access.</li>
 </ul>
 <div class="chips"><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">REST APIs</span><span class="chip">React</span></div>
 </article>
@@ -198,11 +192,11 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <header><h4>ProCC</h4><span class="role">Dedicated Developer</span></header>
 <p class="sum">An eCommerce website built on Node.js, Magento and Vue Storefront.</p>
 <ul>
-<li>Developed and maintained <b>RESTful APIs with Node.js</b> for secure, efficient communication between services.</li>
-<li>Worked directly with the client to discuss requirements, assess technical feasibility and propose technical solutions.</li>
-<li>Coordinated with QA, technical support and management to align on requirements and resolve issues.</li>
-<li>Performed regular code deployments and server maintenance to keep the application stable and up to date.</li>
-<li>Built and enhanced the storefront UI with Vue.js, Vuex and Vue Storefront.</li>
+<li>Built and maintained the <b>RESTful APIs in Node.js</b> that let the platform's services communicate securely and efficiently.</li>
+<li>Spoke with the client directly about requirements, checked what was technically feasible and proposed solutions.</li>
+<li>Worked with QA, technical support and management to agree on requirements and resolve issues.</li>
+<li>Handled regular code deployments and server maintenance to keep the application stable and up to date.</li>
+<li>Built and improved the storefront UI with Vue.js, Vuex and Vue Storefront.</li>
 </ul>
 <div class="chips"><span class="chip">Node.js</span><span class="chip">Mongoose</span><span class="chip">Magento</span><span class="chip">Vue.js</span><span class="chip">Vuex</span><span class="chip">Vue Storefront</span></div>
 </article>
@@ -210,10 +204,10 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <header><h4>Erincondren</h4><span class="role">Full-Stack Developer</span></header>
 <p class="sum">An eCommerce website built with Laravel, MySQL and Vue.js.</p>
 <ul>
-<li>Developed new features and resolved bugs in a <b>Laravel and MySQL</b> application, improving quality and user experience.</li>
-<li>Optimized and maintained existing functionality to improve performance and reliability.</li>
-<li>Worked closely with the testing team, support and management to refine requirements and prioritize fixes.</li>
-<li>Contributed across all SDLC phases: analysis, design, coding, implementation and testing.</li>
+<li>Built new features and fixed bugs in a <b>Laravel and MySQL</b> application, which improved its quality and the user experience.</li>
+<li>Maintained and optimized existing functionality for better performance and reliability.</li>
+<li>Worked closely with the testing team, support and management to refine requirements and decide which fixes came first.</li>
+<li>Took part in every SDLC phase: analysis, design, coding, implementation and testing.</li>
 <li>Built interactive UI components with Vue.js and managed application state with Vuex.</li>
 </ul>
 <div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">Vue.js</span><span class="chip">Vuex</span></div>
@@ -256,7 +250,7 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <section id="integrations"><div class="wrap">
 <p class="eyebrow">Third-party API integrations</p>
 <h2>18 services integrated</h2>
-<p class="intro">Each of these was connected to a production application, with data kept in sync between the service and the product.</p>
+<p class="intro">I connected each of these to a production application and kept data in sync between the service and the product.</p>
 <div class="filters" role="group" aria-label="Filter integrations by category">
 <button type="button" data-f="all" aria-pressed="true">All</button>
 <button type="button" data-f="pay" aria-pressed="false">Payments</button>
@@ -284,14 +278,14 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <section class="band" id="services"><div class="wrap">
 <p class="eyebrow">What I do</p>
 <h2>Areas of expertise</h2>
-<p class="intro">Six areas where I have delivered production work, from API design through to deployment and team leadership.</p>
+<p class="intro">Six kinds of work I have done in production, from API design to deployment and leading a team.</p>
 <div class="svc">
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg><h3>API development</h3><p>RESTful and GraphQL APIs built with Node.js, Express.js and TypeScript. I designed a GraphQL (Apollo) API gateway that unified multiple services and reduced API response time.</p></div>
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><h3>Database design</h3><p>Schema design and query optimization on PostgreSQL, MySQL and MongoDB, using Prisma, Sequelize and Mongoose as the data layer.</p></div>
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8"/></svg><h3>Third-party integrations</h3><p>18 services connected with reliable data syncing: payments, messaging and email, calendars, video meetings and social platforms.</p></div>
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Full stack web applications</h3><p>Complete web applications with React.js or Vue.js frontends on Node.js or Laravel backends, covering every SDLC phase from analysis to testing.</p></div>
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg><h3>Deployment and server operations</h3><p>Code deployment, Nginx configuration, domain setup and SSL on AWS, DigitalOcean and Google Cloud, plus debugging and performance tuning in production.</p></div>
-<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14.5c1.8.9 3 2.7 3 5.5"/></svg><h3>Technical leadership</h3><p>Leading development teams since 2020: gathering requirements from clients, setting technical direction, and planning sprints and releases in Jira.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg><h3>API development</h3><p>I build RESTful and GraphQL APIs with Node.js, Express.js and TypeScript. One example is a GraphQL (Apollo) API gateway that unified multiple services and reduced API response time.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><h3>Database design</h3><p>I design schemas and optimize queries on PostgreSQL, MySQL and MongoDB, with Prisma, Sequelize or Mongoose as the data layer.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8"/></svg><h3>Third-party integrations</h3><p>I have connected 18 services to live products and kept their data in sync: payments, messaging and email, calendars, video meetings and social platforms.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Full stack web applications</h3><p>I build complete web applications, with React.js or Vue.js on the frontend and Node.js or Laravel on the backend, and I work through every SDLC phase from analysis to testing.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg><h3>Deployment and server operations</h3><p>I handle code deployment, Nginx configuration, domain setup and SSL on AWS, DigitalOcean and Google Cloud, and I debug and tune applications once they are in production.</p></div>
+<div class="sv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14.5c1.8.9 3 2.7 3 5.5"/></svg><h3>Technical leadership</h3><p>I have led development teams since 2020. I gather requirements from clients, set the technical direction, and plan sprints and releases in Jira.</p></div>
 </div>
 </div></section>
 
@@ -336,7 +330,7 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;letter-spacing:-.015em;margi
 <section class="band" id="process"><div class="wrap">
 <p class="eyebrow">How I work</p>
 <h2>From requirements to release</h2>
-<p class="intro">The same four stages run through every project I lead.</p>
+<p class="intro">Every project I lead goes through the same four stages.</p>
 <div class="steps">
 <div class="step"><h3>Understand</h3><p>I talk to the client directly, gather requirements, assess technical feasibility and agree on what will be built.</p></div>
 <div class="step"><h3>Design</h3><p>I define the API architecture and database design, then break the work into prioritized sprints in Jira.</p></div>
@@ -379,16 +373,92 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <p class="eyebrow">Contact</p>
 <h2>Let's talk about your next project or role</h2>
 <p class="intro">I am open to Full Stack Developer and Tech Lead opportunities. Email is the quickest way to reach me.</p>
+<div class="cgrid">
 <div class="rows">
-<div class="row"><div><small>Email</small><span class="v">dholakiyahardik10@gmail.com</span></div><button class="copy" type="button" data-copy="dholakiyahardik10@gmail.com">Copy</button></div>
-<div class="row"><div><small>Phone</small><span class="v">+91 9099 130174</span></div><button class="copy" type="button" data-copy="+919099130174">Copy</button></div>
-<div class="row"><div><small>LinkedIn</small><a class="v" href="https://www.linkedin.com/in/hardik-dholakiya" target="_blank" rel="noopener">linkedin.com/in/hardik-dholakiya</a></div></div>
-<div class="row"><div><small>GitHub</small><a class="v" href="https://github.com/dholakiya-hardik" target="_blank" rel="noopener">github.com/dholakiya-hardik</a></div></div>
+<div class="row"><span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div class="rt"><b>Direct Email</b><span class="v">dholakiyahardik10@gmail.com</span></div><button class="copy" type="button" data-copy="dholakiyahardik10@gmail.com">Copy</button></div>
+<div class="row"><span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div class="rt"><b>Phone</b><span class="v">+91 9099 130174</span></div><button class="copy" type="button" data-copy="+919099130174">Copy</button></div>
+<div class="row"><span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.010M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span><div class="rt"><b>LinkedIn</b><span class="v">in/hardik-dholakiya</span></div><a class="copy" href="https://www.linkedin.com/in/hardik-dholakiya" target="_blank" rel="noopener">Connect<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+<div class="row"><span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.500-4-2-6-2m12 4v-3.500c0-1 .100-1.400-.500-2 2.800-.300 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.100-3.200s-1.100-.300-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.100 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.600.600-.600 1.200-.500 2V21"/></svg></span><div class="rt"><b>GitHub</b><span class="v">github.com/dholakiya-hardik</span></div><a class="copy" href="https://github.com/dholakiya-hardik" target="_blank" rel="noopener">Code<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+<div class="row meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>Ahmedabad, India</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>IST (UTC+5:30)</span></div>
+</div>
+<form class="cform" id="cform" action="https://formsubmit.co/dholakiyahardik10@gmail.com" method="POST">
+<h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Send a Message</h3>
+<p class="fnote">Fill in the fields below and your message will arrive in my inbox.</p>
+<input type="hidden" name="_subject" value="New message from your portfolio website">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="frow">
+<label>Your Name<input type="text" name="name" required maxlength="80" autocomplete="name" placeholder="Your full name"></label>
+<label>Your Email<input type="email" name="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></label>
+</div>
+<label>Message<textarea name="message" required rows="5" maxlength="3000" placeholder="Tell me about the role, the project or your question"></textarea></label>
+<button class="fsend" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.500l7 3 3 7zM10 13.500 21 3"/></svg><span>Send Message</span></button>
+<p class="fstat" id="fstat" role="status" aria-live="polite"></p>
+</form>
 </div>
 </div></section>
-<footer><div class="wrap"><span>Hardik Dholakiya · Full Stack Developer and Tech Lead</span><span>Ahmedabad, Gujarat, India</span></div></footer>
+<footer><div class="wrap"><span>Hardik Dholakiya · Full Stack Developer and Tech Lead</span><span><a href="assets/Hardik_Dholakiya_Resume.pdf" download>Download resume</a> · Ahmedabad, Gujarat, India</span></div></footer>
 
 <style>
+/* Profile photo, resume links */
+.pcard{min-width:0;width:100%;max-width:430px;justify-self:end;padding:18px;border-radius:28px;background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff;box-shadow:0 40px 80px -40px rgba(79,70,229,.55)}
+.pphoto{position:relative;aspect-ratio:5/6;border-radius:18px;overflow:hidden;border:1px solid #fff;background:linear-gradient(150deg,#dfe4ff,#f1e4ff 55%,#ffe6da)}
+.pphoto img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.pphoto .ph{display:none;position:absolute;inset:0;place-items:center;padding-bottom:70px;font:800 104px var(--disp);letter-spacing:-.04em;background:linear-gradient(95deg,var(--acc) 10%,#9b5cf6 50%,var(--acc2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pphoto.none img{display:none}.pphoto.none .ph{display:grid}
+.pwho{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid #fff;box-shadow:0 10px 24px -14px rgba(25,26,46,.45)}
+.pwho strong{display:block;font:800 17px/1.25 var(--disp);color:var(--ink)}
+.pwho small{font:500 13.5px var(--body);color:var(--mute)}
+.pexp{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font:700 13px var(--body);color:var(--ink);background:var(--accsoft);border:1px solid rgba(79,70,229,.22);padding:7px 11px;border-radius:10px}
+.pexp svg{width:15px;height:15px;stroke:var(--acc2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ptags{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:14px}
+@media (max-width:880px){.pcard{justify-self:start}}
+a.copy{text-decoration:none;display:inline-block}
+footer a{color:inherit}
+.links a{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.links a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:1020px){.links a.opt{display:none}}
+@media (max-width:780px){.links a:not(.cta):not(.res){display:none}}
+@media (max-width:480px){.links a.res{display:none}}
+.cform{margin-top:28px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.cform h3{color:#fff;font-size:24px;font-weight:800;margin-bottom:6px}
+.fnote{color:#c7cbe8;margin-bottom:18px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cform label{display:block;font:600 12px var(--mono);color:#c4b5fd;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+.cform input[type=text],.cform input[type=email],.cform textarea{display:block;width:100%;margin-top:8px;padding:13px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font:400 16px var(--body);letter-spacing:0;text-transform:none}
+.cform textarea{resize:vertical;min-height:130px}
+.cform ::placeholder{color:#8d91b5}
+.cform input:focus,.cform textarea:focus{outline:2px solid #c4b5fd;outline-offset:1px;border-color:transparent}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fact{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
+.fsend{font:700 16px var(--body);padding:13px 26px;border-radius:999px;border:0;cursor:pointer;color:#fff;background:linear-gradient(95deg,var(--acc),#7c5cf6);box-shadow:0 14px 30px -12px rgba(79,70,229,.8)}
+.fsend:hover{filter:brightness(1.1)}.fsend[disabled]{opacity:.6;cursor:default}
+.fstat{margin:0;color:#c7cbe8;font-size:15.5px}.fstat.ok{color:#8fe3a8}.fstat.bad{color:#ffb4a3}.fstat a{color:#fff}
+@media (max-width:720px){.frow{grid-template-columns:1fr}}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.cgrid{display:grid;grid-template-columns:1fr 1.12fr;gap:20px;align-items:start}
+.cgrid>*{min-width:0}
+.contact .rows{grid-template-columns:1fr;gap:12px}
+.contact .row{justify-content:flex-start;gap:14px;padding:14px 16px}
+.rico{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(124,92,246,.38),rgba(240,96,63,.3));border:1px solid rgba(255,255,255,.16)}
+.rico svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.rt{flex:1;min-width:0}
+.rt b{display:block;font:700 17px/1.3 var(--disp);color:#fff}
+.contact .row .v{font-size:13px;color:#c7cbe8;display:block}
+.contact .copy{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:13.500px;padding:7px 13px}
+.contact .copy svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.two{display:flex;gap:6px;flex:none}
+.row.meta{justify-content:space-between;font:500 14px var(--mono);color:#c7cbe8;flex-wrap:wrap}
+.row.meta span{display:inline-flex;align-items:center;gap:8px}
+.row.meta svg{width:16px;height:16px;stroke:#fdba9b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.contact .cform{margin:0;padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.06)}
+.cform h3{display:flex;align-items:center;gap:10px}
+.cform h3 svg{width:24px;height:24px;stroke:#fdba9b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fsend{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;border-radius:16px;padding:16px 26px;font-size:17px;margin-top:6px}
+.fsend svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fstat{margin-top:14px}.fstat:empty{display:none}
+@media (max-width:900px){.cgrid{grid-template-columns:1fr}}
+@media (max-width:420px){.contact .row{flex-wrap:wrap}.two{margin-left:58px}}
 /* Soft glass skin */
 body{overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:
@@ -399,12 +469,12 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:
 h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.03em}
 .eyebrow{color:var(--acc);font-weight:500}
 .nav{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;top:12px;padding:0 14px}
-.nav .wrap{max-width:920px;height:56px;padding:0 8px 0 24px;border-radius:999px;background:rgba(255,255,255,.66);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff;box-shadow:0 10px 30px -18px rgba(25,26,46,.35)}
+.nav .wrap{max-width:1052px;height:56px;padding:0 8px 0 24px;border-radius:999px;background:rgba(255,255,255,.66);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff;box-shadow:0 10px 30px -18px rgba(25,26,46,.35)}
 .brand span{color:var(--acc2)}
 .links a{border-radius:999px}.links a:hover,.links a.on{background:rgba(79,70,229,.09);color:var(--acc)}
 .links a.cta{background:var(--ink);color:#fff}
 .hero{position:relative;overflow:hidden;border-bottom:0;margin-top:-68px;padding:150px 0 56px}
-.hero .wrap{position:relative}
+.hero .wrap{position:relative;align-items:start}
 .aurora{position:absolute;inset:0;pointer-events:none}
 .aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:drift 16s ease-in-out infinite alternate}
 .aurora i:nth-child(1){width:420px;height:420px;background:#b9c8ff;left:-100px;top:20px}
@@ -473,6 +543,7 @@ footer{background:none;border-top:1px solid var(--line);color:var(--mute)}
 (function(){
   document.documentElement.classList.add('js');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,IO='IntersectionObserver' in window;
+  ['me'].forEach(function(id){var b=document.getElementById(id),im=b&&b.querySelector('img');if(!im)return;var miss=function(){b.classList.add('none')};if(im.complete&&!im.naturalWidth)miss();else im.addEventListener('error',miss)});
   var tr=document.getElementById('track');
   if(tr&&!reduce){[].slice.call(tr.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');tr.appendChild(c)})}
   var rv=document.querySelectorAll('.stat,.glance,.sv,.skr,.proj,.step,.ed,.contact .wrap');
@@ -488,14 +559,60 @@ footer{background:none;border-top:1px solid var(--line);color:var(--mute)}
     items.forEach(function(i){var on=f==='all'||i.dataset.c===f;i.classList.toggle('off',!on);if(on)n++});
     out.textContent=f==='all'?'Showing all 18 integrations':'Showing '+n+' of 18 integrations: '+b.textContent;
   })});
-  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('button.copy').forEach(function(b){b.addEventListener('click',function(){
     var done=function(t){b.textContent=t;b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1600)};
     try{navigator.clipboard.writeText(b.dataset.copy).then(function(){done('Copied')},function(){done('Select and copy')})}catch(e){done('Select and copy')}
   })});
+  var cf=document.getElementById('cform'),fs=document.getElementById('fstat');
+  if(cf&&window.fetch){cf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d={},btn=cf.querySelector('.fsend'),lab=btn.querySelector('span');
+    [].forEach.call(cf.elements,function(el){if(el.name)d[el.name]=el.value});
+    if(d._honey){return}
+    delete d._honey;
+    var fail=function(){fs.className='fstat bad';fs.innerHTML='Sorry, the message could not be sent. Please email me at <a href="mailto:dholakiyahardik10@gmail.com">dholakiyahardik10@gmail.com</a>.';btn.disabled=false;lab.textContent='Send Message'};
+    btn.disabled=true;lab.textContent='Sending...';fs.className='fstat';fs.textContent='';
+    fetch('https://formsubmit.co/ajax/dholakiyahardik10@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(j){if(j&&String(j.success)==='true'){fs.className='fstat ok';fs.textContent='Thank you. Your message has been sent.';cf.reset();btn.disabled=false;lab.textContent='Send Message'}else fail()})
+      .catch(fail);
+  })}
+
+  // background: drifting dots that link up and react to the cursor
+  var cv=document.getElementById('fx');
+  if(cv&&cv.getContext&&!reduce){
+    var cx=cv.getContext('2d'),W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2),P=[],mx=-9999,my=-9999,gx=-9999,gy=-9999,run=true;
+    var COL=['79,70,229','240,96,63','14,165,160','155,92,246'];
+    var size=function(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+      var n=Math.max(24,Math.min(80,Math.round(W*H/22000)));
+      while(P.length<n)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:1.4+Math.random()*2.2,c:COL[P.length%4]});
+      P.length=n};
+    size();addEventListener('resize',size);
+    addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;mx=e.clientX;my=e.clientY;if(gx<-999){gx=mx;gy=my}});
+    document.addEventListener('pointerleave',function(){mx=my=-9999});
+    document.addEventListener('visibilitychange',function(){run=!document.hidden;if(run)requestAnimationFrame(tick)});
+    var tick=function(){
+      if(!run)return;
+      cx.clearRect(0,0,W,H);
+      if(mx>-999){gx+=(mx-gx)*.08;gy+=(my-gy)*.08;
+        var g=cx.createRadialGradient(gx,gy,0,gx,gy,260);g.addColorStop(0,'rgba(124,92,246,.16)');g.addColorStop(.5,'rgba(240,96,63,.06)');g.addColorStop(1,'rgba(124,92,246,0)');
+        cx.fillStyle=g;cx.fillRect(gx-260,gy-260,520,520)}
+      for(var i=0;i<P.length;i++){var a=P[i];
+        var dx=a.x-mx,dy=a.y-my,d2=dx*dx+dy*dy;
+        if(d2<32400&&d2>1){var d=Math.sqrt(d2),f=(180-d)/180*.6;a.x+=dx/d*f;a.y+=dy/d*f;
+          cx.strokeStyle='rgba('+a.c+','+(.35*(1-d/180))+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mx,my);cx.stroke()}
+        a.x+=a.vx;a.y+=a.vy;
+        if(a.x<-10)a.x=W+10;else if(a.x>W+10)a.x=-10;if(a.y<-10)a.y=H+10;else if(a.y>H+10)a.y=-10;
+        for(var k=i+1;k<P.length;k++){var b=P[k],ex=a.x-b.x,ey=a.y-b.y,e2=ex*ex+ey*ey;
+          if(e2<16900){cx.strokeStyle='rgba(79,70,229,'+(.13*(1-e2/16900))+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+        cx.fillStyle='rgba('+a.c+',.45)';cx.beginPath();cx.arc(a.x,a.y,a.r,0,6.283);cx.fill()}
+      requestAnimationFrame(tick)};
+    requestAnimationFrame(tick);
+  }
   var links=document.querySelectorAll('.links a');
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',!a.classList.contains('cta')&&a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
-    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)so.observe(s)});
+    links.forEach(function(a){var h=a.getAttribute('href');if(h.charAt(0)!=='#')return;var s=document.querySelector(h);if(s)so.observe(s)});
   }
 })();
 </script>
